@@ -1,0 +1,24 @@
+{
+  "name": "com.techcosmos.inputsystem",
+  "displayName": "Tech-Cosmos Input System",
+  "version": "1.1.0",
+  "description": "Decoupled input intent framework for Unity. Emits InputIntent only; never references skills, targeting, or combat. Integrate via project adapters.",
+  "keywords": [
+    "input",
+    "framework",
+    "decoupled",
+    "intent",
+    "tech-cosmos"
+  ],
+  "category": "Framework",
+  "author": {
+    "name": "Tech-Cosmos",
+    "email": "3427463164@qq.com",
+    "url": "https://github.com/PeterParkers007/Tech-Cosmos"
+  },
+  "unity": "2022.3",
+  "unityRelease": "0f1",
+  "dependencies": {
+    "com.techcosmos.core": "1.1.0"
+  }
+}

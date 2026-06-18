@@ -1,0 +1,16 @@
+{
+  "name": "TechCosmos.InputSystem.Unity",
+  "references": [
+    "TechCosmos.InputSystem.Runtime",
+    "TechCosmos.Core.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
